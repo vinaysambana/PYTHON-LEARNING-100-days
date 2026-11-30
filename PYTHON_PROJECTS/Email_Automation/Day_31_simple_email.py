@@ -1,4 +1,21 @@
 '''
+Creating a Python Virtual Environment in CMD (Windows)
+A Virtual Environment (venv) is an isolated environment that allows you to install and manage Python packages separately for each project.
+Step-by-step commands
+
+Step 1: Open CMD and navigate to your project folder --->
+pip install virtualenv
+
+Step 2: Creating a Virtual Environment --->
+virtualenv (envname)
+
+Step 3: Activate the virtual environment --->
+(envname)\Scripts\activate
+
+Step 4: cd (envname)
+ 
+
+
 Email Automation Using Python ---> Set up Gmail App Password (2-step Verification ON)
 ---> We create a project specific Password
 
